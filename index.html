@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mobile Store</h1>
+    <p>Buy the best mobile phones online</p>
+  </header>
+
+  <main>
+    <section id="categories">
+      <h2>Choose a Category</h2>
+      <select id="categorySelect">
+        <option value="all">All Categories</option>
+        <option value="android">Android Phones</option>
+        <option value="iphone">iPhone Phones</option>
+        <option value="others">Others</option>
+      </select>
+    </section>
+
+    <section id="products">
+      <h2>Products</h2>
+      <div id="productList"></div>
+    </section>
+
+    <section id="checkout">
+      <h2>Checkout</h2>
+      <p>Select your payment method:</p>
+      <label>
+        <input type="radio" name="payment" value="cash" checked> Cash on Delivery
+      </label>
+      <label>
+        <input type="radio" name="payment" value="card"> Pay by Card
+      </label>
+      <button onclick="placeOrder()">Place Order</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
